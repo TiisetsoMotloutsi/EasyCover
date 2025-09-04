@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/EasyCover/static/css/main.b3912471.css",
+    "main.js": "/EasyCover/static/js/main.1f9cd466.js",
+    "static/js/453.6ef9dec4.chunk.js": "/EasyCover/static/js/453.6ef9dec4.chunk.js",
+    "static/media/2025.png": "/EasyCover/static/media/2025.bd4bed36ec4d5c0cdcd5.png",
+    "static/media/logo.svg": "/EasyCover/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/EasyCover/index.html",
+    "main.b3912471.css.map": "/EasyCover/static/css/main.b3912471.css.map",
+    "main.1f9cd466.js.map": "/EasyCover/static/js/main.1f9cd466.js.map",
+    "453.6ef9dec4.chunk.js.map": "/EasyCover/static/js/453.6ef9dec4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b3912471.css",
+    "static/js/main.1f9cd466.js"
+  ]
+}
